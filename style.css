@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-container {
+  width: 640px;
+  height: 1323px;
+  padding: 42px;
+  background-color: #e3d4ff;
+  border-radius: 18px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.todo-card {
+  background-color: white;
+  border-radius: 35px;
+  width: 556px;
+  height: 368px;
+  padding: 42px;
+}
+
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.todo-header h1 {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.add-btn,
+.more-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.add-btn {
+  font-size: 42px;
+  font-weight: 200;
+}
+
+.more-btn {
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.category span:last-child {
+  font-size: 14px;
+  color: #666;
+}
+
+.status-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: block;
+}
+
+.green {
+  background-color: #3aaa3a;
+}
+
+.blue-dot {
+  background-color: #20a8e8;
+}
+
+.card-more {
+  border: none;
+  background: none;
+  font-size: 18px;
+  letter-spacing: 4px;
+  cursor: pointer;
+}
+
+.todo-card h2 {
+    margin-top: 22px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.todo-card p {
+    margin-top: 14px;
+    max-width: 400px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1a1919;
+}
+
+.users {
+  margin-top: 120px;
+  display: flex;
+  gap: 8px;
+}
+
+.avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: white;
+  
+}
+
+.blue {
+  background-color: #0066a6;
+}
+
+.orange {
+  background-color: #ff9d3f;
+}
+
+.pink {
+  background-color: #ff2670;
+}
